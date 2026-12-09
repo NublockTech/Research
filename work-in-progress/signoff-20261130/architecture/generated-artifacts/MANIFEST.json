@@ -1,0 +1,94 @@
+[
+  {
+    "artifactName": "xyz-chain-joint-review-latex-and-reports-v0.1.zip",
+    "bytes": 184772,
+    "sha256": "59d52ee2658d273bce13fc5afb1c63db3b6cc5c4dbad24989e6cbd8989bcefe0",
+    "parts": [
+      "work-in-progress/signoff-20261130/architecture/generated-artifacts/01-xyz-chain-joint-review-latex-and-reports-v0.1.zip.part-01.json"
+    ],
+    "classification": "Generated historical PDF or source ZIP; preservation only, superseded versions retained."
+  },
+  {
+    "artifactName": "xyz-chain-joint-review-v0.1.pdf",
+    "bytes": 107364,
+    "sha256": "daf6fe00a98cf2b5d6460d03e9ac755ff8c233188b496ce5a56599d4c366919a",
+    "parts": [
+      "work-in-progress/signoff-20261130/architecture/generated-artifacts/02-xyz-chain-joint-review-v0.1.pdf.part-01.json"
+    ],
+    "classification": "Generated historical PDF or source ZIP; preservation only, superseded versions retained."
+  },
+  {
+    "artifactName": "xyz-chain-whitepaper-v0.1.pdf",
+    "bytes": 165339,
+    "sha256": "c34056d5972086809e96a632586624f725bb08eb3055d50a47e12078e8d9fc75",
+    "parts": [
+      "work-in-progress/signoff-20261130/architecture/generated-artifacts/03-xyz-chain-whitepaper-v0.1.pdf.part-01.json"
+    ],
+    "classification": "Generated historical PDF or source ZIP; preservation only, superseded versions retained."
+  },
+  {
+    "artifactName": "xyz-chain-whitepaper-v0.2.pdf",
+    "bytes": 308585,
+    "sha256": "886cdb7f96ded6e267dc32d86a73d69ce9be63f2e4615e29a3950554046ab178",
+    "parts": [
+      "work-in-progress/signoff-20261130/architecture/generated-artifacts/04-xyz-chain-whitepaper-v0.2.pdf.part-01.json"
+    ],
+    "classification": "Generated historical PDF or source ZIP; preservation only, superseded versions retained."
+  },
+  {
+    "artifactName": "xyz-chain-whitepaper-latex-v0.1.zip",
+    "bytes": 197283,
+    "sha256": "aa17faab89076f2314114ccf68536fe001b00c0b9c97f8f23fa006b969df3276",
+    "parts": [
+      "work-in-progress/signoff-20261130/architecture/generated-artifacts/05-xyz-chain-whitepaper-latex-v0.1.zip.part-01.json"
+    ],
+    "classification": "Generated historical PDF or source ZIP; preservation only, superseded versions retained."
+  },
+  {
+    "artifactName": "xyz-chain-whitepaper-latex-v0.2.zip",
+    "bytes": 433029,
+    "sha256": "1127b4ef56286de3713e0880a71da18050a1b93dbd94f1a0387e86a0a15283ff",
+    "parts": [
+      "work-in-progress/signoff-20261130/architecture/generated-artifacts/06-xyz-chain-whitepaper-latex-v0.2.zip.part-01.json"
+    ],
+    "classification": "Generated historical PDF or source ZIP; preservation only, superseded versions retained."
+  },
+  {
+    "artifactName": "catalyst-next-whitepaper-v0.1.pdf",
+    "bytes": 165242,
+    "sha256": "efe115944851e716fc6d909a359afd7078e86a7f8678f2e9792c4709fde4e680",
+    "parts": [
+      "work-in-progress/signoff-20261130/architecture/generated-artifacts/07-catalyst-next-whitepaper-v0.1.pdf.part-01.json"
+    ],
+    "classification": "Generated historical PDF or source ZIP; preservation only, superseded versions retained."
+  },
+  {
+    "artifactName": "catalyst-next-whitepaper-latex-v0.1.zip",
+    "bytes": 197302,
+    "sha256": "a02e933c33b7d0187028fa6e636bd6824e2b82703432c0627d67f4104d13f4b5",
+    "parts": [
+      "work-in-progress/signoff-20261130/architecture/generated-artifacts/08-catalyst-next-whitepaper-latex-v0.1.zip.part-01.json"
+    ],
+    "classification": "Generated historical PDF or source ZIP; preservation only, superseded versions retained."
+  },
+  {
+    "artifactName": "xyz-chain-v06-publication-package.zip",
+    "bytes": 2026672,
+    "sha256": "ef9c44e3bf127522da7cfb68b7aa0796afe80ebc91895cc0ebbd4260f1753e04",
+    "parts": [
+      "work-in-progress/signoff-20261130/architecture/generated-artifacts/09-xyz-chain-v06-publication-package.zip.part-01.json",
+      "work-in-progress/signoff-20261130/architecture/generated-artifacts/09-xyz-chain-v06-publication-package.zip.part-02.json",
+      "work-in-progress/signoff-20261130/architecture/generated-artifacts/09-xyz-chain-v06-publication-package.zip.part-03.json"
+    ],
+    "classification": "Generated historical PDF or source ZIP; preservation only, superseded versions retained."
+  },
+  {
+    "artifactName": "main.pdf",
+    "bytes": 483222,
+    "sha256": "3d19ef3e2d25dacd8625030c40fe3e66fa2b8048c5eb4cddcd42c94f853398e9",
+    "parts": [
+      "work-in-progress/signoff-20261130/architecture/generated-artifacts/10-main.pdf.part-01.json"
+    ],
+    "classification": "Generated historical PDF or source ZIP; preservation only, superseded versions retained."
+  }
+]
