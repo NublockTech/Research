@@ -1,0 +1,489 @@
+{
+  "variant": "xyz-security-audit-v06",
+  "repository": "NublockTech/ai-agent-toolchain",
+  "originalBase": null,
+  "limitations": "Read-only audit preservation; findings remain open; no exploit execution or cryptographic acceptance. Binary artifacts listed separately if any.",
+  "files": [
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/.gitignore",
+      "mode": "100644",
+      "sha256": "5f12371dbcae998c498a693c32dd09e48ce4c41b540b68e1acaa54e069ff2dff",
+      "bytes": 35
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/ASSET-REGISTER.json",
+      "mode": "100644",
+      "sha256": "e75ad33d49147c4179f3a294bafeeda34c487014e5eefc4b5d41b661a63cabab",
+      "bytes": 1831
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/AUDIT-METHOD.md",
+      "mode": "100644",
+      "sha256": "ff283819e5149f44169e5ad7942895686aadbb279ff5c6e25c96b995a6a41b77",
+      "bytes": 2685
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/AUDIT-SCOPE.json",
+      "mode": "100644",
+      "sha256": "c9afed6378aa9b026b3454fa789f60a641c0750cfd600062c78eca68447832e5",
+      "bytes": 4582
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/CLOSEOUT-HANDOFF.md",
+      "mode": "100644",
+      "sha256": "7185f70fe6c5bfb6f201b8f7daef70dfbc3af9a7e7ea167035b8a15f9ad8c98c",
+      "bytes": 2375
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/COVERAGE-MATRIX.json",
+      "mode": "100644",
+      "sha256": "6d22c77826d6b0ce28a5308e38a52fa4013e4d7185dc6308765ecc38208eff28",
+      "bytes": 19287
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/FINDINGS.json",
+      "mode": "100644",
+      "sha256": "4fc6353193246f455cb8a7bebd6712555185330500b84182efe227d222b1ca57",
+      "bytes": 17211
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/ISSUE-HANDOFF.json",
+      "mode": "100644",
+      "sha256": "79ba41c2c7cd06365ee71d7f5d617aa5d21d6897f739721ce40458a50a3249c7",
+      "bytes": 2211
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/PHASE1-SEAL.json",
+      "mode": "100644",
+      "sha256": "49d58e331e11ad68bbb557f93c85f3234e00d1bd8a6beeab2932b9d94f54e364",
+      "bytes": 1119
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/PHASE2-SEAL.json",
+      "mode": "100644",
+      "sha256": "711cca5db859a8fedd01494a9b46b5f6eabc2ab2cd558629d1bbee6783cb527c",
+      "bytes": 4255
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/PHASE3-SEAL.json",
+      "mode": "100644",
+      "sha256": "6c138d5869d7c221d1daeb94a435bb38f4e869d88d6db2ca6c701fff3367cfae",
+      "bytes": 4006
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/README.md",
+      "mode": "100644",
+      "sha256": "0ae833b14e0ea040b6dd04861c8a352408f05b8966ab1751e78b97c77ef6b7ee",
+      "bytes": 2069
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/SECRET-SCAN.json",
+      "mode": "100644",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/SECURITY-AUDIT.md",
+      "mode": "100644",
+      "sha256": "1d5e1796536ac9bbe73166d73c2387f9e3a9c93d49f6d0cfe1019ea9070718b7",
+      "bytes": 24115
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/SUPPLY-CHAIN-SCREENING.json",
+      "mode": "100644",
+      "sha256": "46d26941c47a6b70f10a92d1a9504ece7a7c24c47ce792daa8283261888722f6",
+      "bytes": 960
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/THIRD-PARTY-BULLETPROOFS-LICENSE.txt",
+      "mode": "100644",
+      "sha256": "c11b881a42d112b7fb0ba3b4731c76d2a0c1f90e9fa62612b83f435ff38d76f7",
+      "bytes": 1068
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/VALIDATION.json",
+      "mode": "100644",
+      "sha256": "6d6aa8408c385556f010b90bd4dbe079c36ed8451cab89081dd7586ddc4613cd",
+      "bytes": 1048
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/black-box-inputs/README.md",
+      "mode": "100644",
+      "sha256": "6a0c6628102229078a58774653abf1fb8c1a14abafe812b396f498e4b3d6a967",
+      "bytes": 917
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/black-box-inputs/schemas/service-contract-v2.json",
+      "mode": "100644",
+      "sha256": "e3c1deaf24171d38312805e786d67206f9c182078c755e3787c9c01e4222a709",
+      "bytes": 23744
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/black-box-inputs/sections/01-foundations.tex",
+      "mode": "100644",
+      "sha256": "971d5ceb735bfed2e09fbcb95154ed86b995bc0b8808f70254fb217ac7efa955",
+      "bytes": 13912
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/black-box-inputs/sections/02-ledger.tex",
+      "mode": "100644",
+      "sha256": "75ee5442fdcef1f469479d184c331ea32f9eeac13ab6edb7490f563ae1ebe07d",
+      "bytes": 16203
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/black-box-inputs/sections/03-contracts-dfs.tex",
+      "mode": "100644",
+      "sha256": "3291690b08bc88712e321b05f81399788d705423eff57eaa8a1c90cf4c13fd95",
+      "bytes": 29455
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/black-box-inputs/sections/04-services-security.tex",
+      "mode": "100644",
+      "sha256": "909eabb3fd49ee47de5e0bebea7fdcca2fbcbf940fb59c71bd9782e08070df63",
+      "bytes": 32493
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/black-box-inputs/sections/16-service-v2.tex",
+      "mode": "100644",
+      "sha256": "12bbe5bd8f042a6d84a1b7fdb7b0dae1062983889e153b1591bf46a93671b4e9",
+      "bytes": 16717
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase1-black-box/assets.json",
+      "mode": "100644",
+      "sha256": "666fb7d25938f50c23ef0c092d01d161c415c0ef47bc37898de4db743a47b148",
+      "bytes": 80576
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase1-black-box/assets.md",
+      "mode": "100644",
+      "sha256": "fff19eac569bc2da387ed22654040824d7bdaed46cef8c860c48431a7e007de3",
+      "bytes": 60911
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase1-black-box/consensus.json",
+      "mode": "100644",
+      "sha256": "7d658879f716cd2b6cd42afac08730a73280b5cf1694e958d2eadd4f7594c659",
+      "bytes": 89509
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase1-black-box/consensus.md",
+      "mode": "100644",
+      "sha256": "2e34e1ab0ef4f92abbf0d3150512a11090209c5f80060913b64c04115e155cf2",
+      "bytes": 62490
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase1-black-box/services.json",
+      "mode": "100644",
+      "sha256": "e505765033cdab1d17d61d77a917b0617b735febfcf5c52d0f2362ed403c0f36",
+      "bytes": 63727
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase1-black-box/services.md",
+      "mode": "100644",
+      "sha256": "fbe8e8339dc7b6542e26355a2d806b62047f16b515b0d760c16b07c9886bcd2f",
+      "bytes": 56740
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase2-open-box/arithmetic-check.json",
+      "mode": "100644",
+      "sha256": "0274e10d0ae51f53a610f5b8f88ad388b2cd9d238e4f75dab99cf1fb48c50d57",
+      "bytes": 477
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase2-open-box/assets-crypto-checks.json",
+      "mode": "100644",
+      "sha256": "0fbb7fd6dc9986e8575a5cfdef472ae2449d13e82ec3a8c30a5fb676b6d2f643",
+      "bytes": 1672
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase2-open-box/assets-crypto-checks.py",
+      "mode": "100644",
+      "sha256": "2d97d7e5a423f0f8c2f6ff6d8cd3721d8a9bbd30b64d4875e8f6759a750c4e20",
+      "bytes": 7039
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase2-open-box/assets-crypto.json",
+      "mode": "100644",
+      "sha256": "1ea677adb070de500d415f7c61544dd11d8c3341372adccd8ab8f06f45496e20",
+      "bytes": 34024
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase2-open-box/assets-crypto.md",
+      "mode": "100644",
+      "sha256": "9005ce3e585afe2c9b01ae87ed243cae9e3525a1005422c463d138162d4ddabc",
+      "bytes": 21644
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase2-open-box/consensus.json",
+      "mode": "100644",
+      "sha256": "dbfba33113049d499f4072fbb4ee8239adc9d8ec7443361b2d2ed3f2040261c5",
+      "bytes": 43521
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase2-open-box/consensus.md",
+      "mode": "100644",
+      "sha256": "8645ff7b781c8eac6352ac4b2261cf17c79e89d14b33f515fbd5d66ab4cc61cf",
+      "bytes": 20580
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase2-open-box/document-check.json",
+      "mode": "100644",
+      "sha256": "e925cce407cd1a354ae17cd793638cb75e616b42da01d19d374cf7c07c24d86f",
+      "bytes": 294
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase2-open-box/evidence/consensus-advisory-coverage.json",
+      "mode": "100644",
+      "sha256": "7efce4f446d5618b59c91874ed24337b05aa07edaa39f6dccb3dc2fe262f50c1",
+      "bytes": 7165
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase2-open-box/evidence/consensus-model-results.json",
+      "mode": "100644",
+      "sha256": "59bef97f0623acf9434a29ef9ead7d58d62cf8c7804e1d2df0985470de9bfdcd",
+      "bytes": 3241
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase2-open-box/evidence/consensus_models.py",
+      "mode": "100644",
+      "sha256": "7f655d5719bc651cdcc1ffc85b612ecf12cedc8120783c59854505432d7b76e4",
+      "bytes": 4229
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase2-open-box/primary-advisories.json",
+      "mode": "100644",
+      "sha256": "9d8d1089d9538d11bc38af4f8148824746f9607add662ec8d0d9f3e034994b94",
+      "bytes": 1885
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase2-open-box/provided-service-check.json",
+      "mode": "100644",
+      "sha256": "5776844786f8e17c25be2731c9077458671edcc2ad5744ce0d6742a5a350c3e8",
+      "bytes": 338
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase2-open-box/reference/bulletproofs-Cargo.toml",
+      "mode": "100644",
+      "sha256": "fcfd8ae3e8535a349764c6050cef3bbee38178c7827d39a8f9a926344aee5822",
+      "bytes": 2138
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase2-open-box/reference/bulletproofs-src-generators.rs",
+      "mode": "100644",
+      "sha256": "2c8a7d04510ff1943427dee2154e3335ed7a176951c6696dbc3cf28fdde86452",
+      "bytes": 11427
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase2-open-box/reference/bulletproofs-src-inner_product_proof.rs",
+      "mode": "100644",
+      "sha256": "d28ecc3ca6364edfe1a8e3abeaa4cfc28afb15ef1ac89af6449f477a00c3428e",
+      "bytes": 18676
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase2-open-box/reference/bulletproofs-src-range_proof-mod.rs",
+      "mode": "100644",
+      "sha256": "2bb76f62574a4b13202db953686d59d1bd1565ee485ab402589149012bd229f0",
+      "bytes": 32478
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase2-open-box/reference/bulletproofs-src-transcript.rs",
+      "mode": "100644",
+      "sha256": "95e3313038e591405381f6aed8d3c6a1532271a33fd90b3cc8af7a1a59a3ae6d",
+      "bytes": 3038
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase2-open-box/reference/primary-source-receipts.json",
+      "mode": "100644",
+      "sha256": "0858f925e4a9abc60fd95dc99f4c8055d39934e7fb8297600c85ff178fd4cd3b",
+      "bytes": 2030
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase2-open-box/services-repro-results.json",
+      "mode": "100644",
+      "sha256": "92aaf316793392804d45aad507965aa782497d723164f12a58261c27640e874e",
+      "bytes": 13373
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase2-open-box/services-repro-tool-copy/fixtures/service-v2-exchanges.json",
+      "mode": "100644",
+      "sha256": "d42ae047384aaba81faa69fe2ac6ff6fc1ef6f95a2587648ed3439150b3655cf",
+      "bytes": 51802
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase2-open-box/services-repro-tool-copy/schemas/service-contract-v2.json",
+      "mode": "100644",
+      "sha256": "e3c1deaf24171d38312805e786d67206f9c182078c755e3787c9c01e4222a709",
+      "bytes": 23744
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase2-open-box/services-repro-tool-copy/tools/check_service_v2.py",
+      "mode": "100644",
+      "sha256": "dc3cf25d3358bc0702c7c9ed1ab58c20418dd6cb9143a44847da0aece9bfcc54",
+      "bytes": 6103
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase2-open-box/services.json",
+      "mode": "100644",
+      "sha256": "5d1d938729c07595b095a1a63fa60b20e29684561159aa5f05711ee46fc8292c",
+      "bytes": 23854
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase2-open-box/services.md",
+      "mode": "100644",
+      "sha256": "021bbcb614e99df596c03b94fc7fd8cb263a6217c7eaa5c8d5013a58b267c239",
+      "bytes": 24600
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase2-open-box/services_repro.py",
+      "mode": "100644",
+      "sha256": "70ba69658413825411e9c3779fccef13c4a773bc5e68c0a84c69b60bb10f600e",
+      "bytes": 12062
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase3-red-blue/ADJUDICATION.json",
+      "mode": "100644",
+      "sha256": "47e4e760e4689c068fee4357ca35a88a8f69a2974088f84e04ed650e21429553",
+      "bytes": 64307
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase3-red-blue/ADJUDICATION.md",
+      "mode": "100644",
+      "sha256": "a9577eb1cc4f3b002b30a6183694df0bcc670ef01c3605e01c5b0cf610d6beca",
+      "bytes": 46338
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase3-red-blue/ADJUDICATOR-PRIMARY-VERIFICATION.json",
+      "mode": "100644",
+      "sha256": "677666e0787169682025549d4ef902ccdcf026f85f665ad4a8da25a817f4e695",
+      "bytes": 1548
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase3-red-blue/BLUE-FINAL.json",
+      "mode": "100644",
+      "sha256": "ca1c4d3de9fac3efc8b4439dc37bce961604ff8515740061c228632a5864b2ca",
+      "bytes": 10806
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase3-red-blue/BLUE-FINAL.md",
+      "mode": "100644",
+      "sha256": "d894f6e0422dc6fce5f5aaf3cb4e78d7ec8d72616f40d6776003010dcdbff2d4",
+      "bytes": 9461
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase3-red-blue/BLUE-ROUND1.json",
+      "mode": "100644",
+      "sha256": "8cfc2d71ad3c5c76710e6d95d52efc91a0369e59877a768937addb552ac56006",
+      "bytes": 40429
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase3-red-blue/BLUE-ROUND1.md",
+      "mode": "100644",
+      "sha256": "9a3b39ec28f30fdd33fc135d02b45a4ec877f140970059fb53fa1d6c7885a819",
+      "bytes": 30377
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase3-red-blue/OWNER-ASSET-MODEL-REPLAY.json",
+      "mode": "100644",
+      "sha256": "0fbb7fd6dc9986e8575a5cfdef472ae2449d13e82ec3a8c30a5fb676b6d2f643",
+      "bytes": 1672
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase3-red-blue/OWNER-CONSENSUS-MODEL-REPLAY.json",
+      "mode": "100644",
+      "sha256": "8c7aabb7112a4c33d4bb8cda0140b606af0ca4227096603510cb714258b65564",
+      "bytes": 1510
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase3-red-blue/OWNER-SERVICE-REPLAY-stdout.json",
+      "mode": "100644",
+      "sha256": "31be86f83b67a5dbeffaf628dbea8216035f599d3514853c31a0e72271afae88",
+      "bytes": 632
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase3-red-blue/OWNER-SERVICE-REPLAY.py",
+      "mode": "100644",
+      "sha256": "70ba69658413825411e9c3779fccef13c4a773bc5e68c0a84c69b60bb10f600e",
+      "bytes": 12062
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase3-red-blue/RED-ROUND1.json",
+      "mode": "100644",
+      "sha256": "71b9f9204a81fc9b2c01fd9132194d0cb44b1d263ef5f7a5e9a9b80a01b49279",
+      "bytes": 44088
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase3-red-blue/RED-ROUND1.md",
+      "mode": "100644",
+      "sha256": "d89f135edc0d7cf685e1495ae399d1636db64ffe5e951000b372d3df083cf4ba",
+      "bytes": 34916
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase3-red-blue/RED-ROUND2.json",
+      "mode": "100644",
+      "sha256": "d48a4b6f0c0237c09ebff13838ae9312e2f73dc93c493f6b91c6b92bed512b8d",
+      "bytes": 26659
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase3-red-blue/RED-ROUND2.md",
+      "mode": "100644",
+      "sha256": "fb15b63dd400e62f28b2a8cd3bb0f0a0e64f7c9d06986dc8920291717b92d614",
+      "bytes": 19291
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase3-red-blue/blue-lf-repro-copy/fixtures/service-v2-exchanges.json",
+      "mode": "100644",
+      "sha256": "d42ae047384aaba81faa69fe2ac6ff6fc1ef6f95a2587648ed3439150b3655cf",
+      "bytes": 51802
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase3-red-blue/blue-lf-repro-copy/schemas/service-contract-v2.json",
+      "mode": "100644",
+      "sha256": "e3c1deaf24171d38312805e786d67206f9c182078c755e3787c9c01e4222a709",
+      "bytes": 23744
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase3-red-blue/blue-lf-repro-copy/tools/check_service_v2.py",
+      "mode": "100644",
+      "sha256": "dc3cf25d3358bc0702c7c9ed1ab58c20418dd6cb9143a44847da0aece9bfcc54",
+      "bytes": 6103
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase3-red-blue/blue-lf-reproduction.json",
+      "mode": "100644",
+      "sha256": "21e47630cd2fde635c8226be6d783c6a97fdecb812c00d83600e0cbda11de6ba",
+      "bytes": 1452
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase3-red-blue/blue-lf-reproduction.py",
+      "mode": "100644",
+      "sha256": "edc6ac0b0a11471124ed1092c9ec75965976e54cfaac1af4ad03eb2270f19929",
+      "bytes": 2722
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase3-red-blue/services-repro-results.json",
+      "mode": "100644",
+      "sha256": "92aaf316793392804d45aad507965aa782497d723164f12a58261c27640e874e",
+      "bytes": 13373
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase3-red-blue/services-repro-tool-copy/fixtures/service-v2-exchanges.json",
+      "mode": "100644",
+      "sha256": "d42ae047384aaba81faa69fe2ac6ff6fc1ef6f95a2587648ed3439150b3655cf",
+      "bytes": 51802
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase3-red-blue/services-repro-tool-copy/schemas/service-contract-v2.json",
+      "mode": "100644",
+      "sha256": "e3c1deaf24171d38312805e786d67206f9c182078c755e3787c9c01e4222a709",
+      "bytes": 23744
+    },
+    {
+      "path": "research/xyz-chain/reviews/v0.6-security-audit/phase3-red-blue/services-repro-tool-copy/tools/check_service_v2.py",
+      "mode": "100644",
+      "sha256": "dc3cf25d3358bc0702c7c9ed1ab58c20418dd6cb9143a44847da0aece9bfcc54",
+      "bytes": 6103
+    }
+  ],
+  "sourceFiles": 80
+}
